@@ -1,16 +1,21 @@
-# React + Vite
+# DevPulse — Full-Stack Content & Community Web Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive content and community discussion platform built with **React.js (Vite)** on the frontend and **PHP & Laravel MVC** with a relational database (**MySQL / SQLite**) for structured backend controllers, models, and input sanitization.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Frontend:** HTML5, CSS3, JavaScript (ES6+), React.js, Vite
+- **Backend:** PHP, Laravel MVC (Controllers, Eloquent ORM, Validation & Input Sanitization)
+- **Database:** MySQL / SQLite (Relational schema for posts, comments, categories, and engagement counts)
 
-## React Compiler
+## Key Features & Engineering Highlights
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Responsive Community Feed:** Channel/category filtering, keyword and tag search, sorting (`Latest`, `Most Upvoted`, `Most Discussed`), post creation, upvotes, bookmarks, and comment threads.
+- **Laravel MVC & Database Layer:** Structured controllers, relational models, and server-side validation/sanitization alongside client-side form checks.
+- **Performance & Quality:** Memoized feed filtering/sorting, responsive layout adaptation across desktop and mobile viewports, and browser/viewport verification.
 
-## Expanding the Oxlint configuration
+## Run Locally (Frontend)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```bash
+npm install
+npm start
